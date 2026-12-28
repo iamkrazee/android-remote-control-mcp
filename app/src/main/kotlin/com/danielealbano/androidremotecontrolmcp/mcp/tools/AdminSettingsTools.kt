@@ -138,7 +138,11 @@ class SetSystemSettingHandler(
         val namespace = requireNamespace(arguments)
         val key = requireKey(arguments)
         val value =
-            arguments?.get("value")?.jsonPrimitive?.takeIf { it.isString }?.content
+            arguments
+                ?.get("value")
+                ?.jsonPrimitive
+                ?.takeIf { it.isString }
+                ?.content
                 ?: throw McpToolException.InvalidParams("value: required string")
 
         val hasSecure =
@@ -219,7 +223,12 @@ private val VALID_NAMESPACES = setOf(NAMESPACE_SYSTEM, NAMESPACE_SECURE, NAMESPA
 
 private fun requireNamespace(arguments: JsonObject?): String {
     val raw =
-        arguments?.get("namespace")?.jsonPrimitive?.takeIf { it.isString }?.content?.lowercase()
+        arguments
+            ?.get("namespace")
+            ?.jsonPrimitive
+            ?.takeIf { it.isString }
+            ?.content
+            ?.lowercase()
             ?: throw McpToolException.InvalidParams("namespace: required string (system, secure, or global)")
     if (raw !in VALID_NAMESPACES) {
         throw McpToolException.InvalidParams("namespace: must be one of system, secure, global")
@@ -229,7 +238,12 @@ private fun requireNamespace(arguments: JsonObject?): String {
 
 private fun requireKey(arguments: JsonObject?): String {
     val raw =
-        arguments?.get("key")?.jsonPrimitive?.takeIf { it.isString }?.content?.trim()
+        arguments
+            ?.get("key")
+            ?.jsonPrimitive
+            ?.takeIf { it.isString }
+            ?.content
+            ?.trim()
             ?: throw McpToolException.InvalidParams("key: required non-empty string")
     if (raw.isEmpty()) {
         throw McpToolException.InvalidParams("key: must not be blank")
