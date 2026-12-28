@@ -80,6 +80,21 @@ internal val ALL_TOOL_CATEGORIES: List<ToolCategory> =
                     R.string.mcp_tool_dismiss_keyboard,
                     R.string.tool_call_action_dismiss_keyboard,
                 ),
+                ToolEntry(
+                    "admin_lock_screen",
+                    R.string.mcp_tool_admin_lock_screen,
+                    R.string.tool_call_action_admin_lock_screen,
+                ),
+                ToolEntry(
+                    "get_system_setting",
+                    R.string.mcp_tool_get_system_setting,
+                    R.string.tool_call_action_get_system_setting,
+                ),
+                ToolEntry(
+                    "set_system_setting",
+                    R.string.mcp_tool_set_system_setting,
+                    R.string.tool_call_action_set_system_setting,
+                ),
             ),
         ),
         ToolCategory(

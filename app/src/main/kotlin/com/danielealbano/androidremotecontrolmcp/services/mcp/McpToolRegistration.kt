@@ -10,6 +10,7 @@ import com.danielealbano.androidremotecontrolmcp.mcp.tools.ReferenceCountedToolC
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.ShellToolContext
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.ToolCallIndicator
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.ToolUsageRecorder
+import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerAdminSettingsTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerAppManagementTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerCalendarTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerCallTools
@@ -134,6 +135,7 @@ class McpToolRegistration
                 toolNamePrefix,
                 perms,
             )
+            registerAdminSettingsTools(registrar, context, toolNamePrefix, perms)
             registerTouchActionTools(registrar, a.actionExecutor, toolNamePrefix, perms)
             registerGestureTools(registrar, a.actionExecutor, toolNamePrefix, perms)
             registerNodeActionTools(

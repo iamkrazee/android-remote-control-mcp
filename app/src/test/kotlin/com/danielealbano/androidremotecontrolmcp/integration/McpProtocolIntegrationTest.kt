@@ -167,6 +167,9 @@ class McpProtocolIntegrationTest {
                 "android_open_quick_settings",
                 "android_lock_screen",
                 "android_dismiss_keyboard",
+                "android_admin_lock_screen",
+                "android_get_system_setting",
+                "android_set_system_setting",
                 // Text input
                 "android_type_append_text",
                 "android_type_insert_text",
