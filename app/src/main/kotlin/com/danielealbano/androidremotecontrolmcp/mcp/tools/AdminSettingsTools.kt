@@ -156,6 +156,24 @@ class SetSystemSettingHandler(
         }
 
         val resolver = context.contentResolver
+        writeSetting(resolver, namespace, key, value)
+
+        return McpToolUtils.textResult(
+            buildJsonObject {
+                put("namespace", namespace)
+                put("key", key)
+                put("value", value)
+                put("status", "updated")
+            }.toString(),
+        )
+    }
+
+    private fun writeSetting(
+        resolver: android.content.ContentResolver,
+        namespace: String,
+        key: String,
+        value: String,
+    ) {
         val ok =
             try {
                 when (namespace) {
@@ -167,21 +185,13 @@ class SetSystemSettingHandler(
             } catch (e: SecurityException) {
                 throw McpToolException.PermissionDenied(
                     "Android refused writing $namespace/$key: ${e.message}",
+                    cause = e,
                 )
             }
 
         if (!ok) {
             throw McpToolException.ActionFailed("Failed to write setting $namespace/$key")
         }
-
-        return McpToolUtils.textResult(
-            buildJsonObject {
-                put("namespace", namespace)
-                put("key", key)
-                put("value", value)
-                put("status", "updated")
-            }.toString(),
-        )
     }
 
     fun register(
