@@ -35,7 +35,7 @@ class McpProtocolIntegrationTest {
         }
 
     @Test
-    fun `listTools returns all 97 registered tools`() =
+    fun `listTools returns all 101 registered tools`() =
         runTest {
             McpIntegrationTestHelper.withTestApplication { client, _ ->
                 val result = client.listTools()
@@ -135,7 +135,7 @@ class McpProtocolIntegrationTest {
         }
 
     companion object {
-        private const val EXPECTED_TOOL_COUNT = 97
+        private const val EXPECTED_TOOL_COUNT = 101
 
         private val EXPECTED_TOOL_NAMES =
             setOf(
@@ -170,6 +170,7 @@ class McpProtocolIntegrationTest {
                 "android_admin_lock_screen",
                 "android_get_system_setting",
                 "android_set_system_setting",
+                "android_set_accessibility_enabled",
                 // Text input
                 "android_type_append_text",
                 "android_type_insert_text",

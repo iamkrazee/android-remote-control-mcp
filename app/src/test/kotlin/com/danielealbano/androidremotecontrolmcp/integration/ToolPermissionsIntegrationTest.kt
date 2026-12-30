@@ -288,6 +288,7 @@ class ToolPermissionsIntegrationTest {
                 "admin_lock_screen",
                 "get_system_setting",
                 "set_system_setting",
+                "set_accessibility_enabled",
                 "pinch",
                 "custom_gesture",
                 "find_nodes",

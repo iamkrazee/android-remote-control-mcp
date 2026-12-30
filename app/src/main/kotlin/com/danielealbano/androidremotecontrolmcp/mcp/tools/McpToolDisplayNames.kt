@@ -95,6 +95,11 @@ internal val ALL_TOOL_CATEGORIES: List<ToolCategory> =
                     R.string.mcp_tool_set_system_setting,
                     R.string.tool_call_action_set_system_setting,
                 ),
+                ToolEntry(
+                    "set_accessibility_enabled",
+                    R.string.mcp_tool_set_accessibility_enabled,
+                    R.string.tool_call_action_set_accessibility_enabled,
+                ),
             ),
         ),
         ToolCategory(
