@@ -233,7 +233,7 @@ fun ServerScreen(
                     }
                 },
                 onChannelStopClick = { channelViewModel.stopChannel() },
-                startEnabled = isAccessibilityEnabled,
+                startEnabled = true,
                 mcpStartBlockedMessage = listenerCheck.startProblem?.toUiText()?.resolve(),
                 mcpBusy = renewal.inProgress,
             )

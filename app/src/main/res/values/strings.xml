@@ -127,6 +127,12 @@
     <string name="mcp_tool_wake_screen">Wake Screen</string>
     <!-- Settings, MCP Tools: name of a tool an AI agent can use, next to its on/off switch, also shown in the banner at the top of the screen while an AI agent uses it; an action name, like a menu item; hides the on-screen keyboard -->
     <string name="mcp_tool_dismiss_keyboard">Dismiss Keyboard</string>
+    <string name="mcp_tool_admin_lock_screen" translatable="false">Admin Lock Screen</string>
+    <string name="mcp_tool_get_system_setting" translatable="false">Get System Setting</string>
+    <string name="mcp_tool_set_system_setting" translatable="false">Set System Setting</string>
+    <string name="mcp_tool_set_accessibility_enabled" translatable="false">Toggle Accessibility Service</string>
+    <string name="device_admin_label" translatable="false">MCP Device Admin</string>
+    <string name="device_admin_description" translatable="false">Allows remote screen locking and prevents accidental uninstall.</string>
     <!-- Settings, MCP Tools: name of a tool an AI agent can use, next to its on/off switch, also shown in the banner at the top of the screen while an AI agent uses it; an action name, like a menu item; taps the screen -->
     <string name="mcp_tool_tap">Tap</string>
     <!-- Settings, MCP Tools: name of a tool an AI agent can use, next to its on/off switch, also shown in the banner at the top of the screen while an AI agent uses it; an action name, like a menu item; long-presses the screen -->
@@ -518,6 +524,10 @@
     <string name="tool_call_action_wake_screen">Waking the screen</string>
     <!-- Active tool banner: Closes the on-screen keyboard. -->
     <string name="tool_call_action_dismiss_keyboard">Hiding the keyboard</string>
+    <string name="tool_call_action_admin_lock_screen" translatable="false">Locking screen (Admin)</string>
+    <string name="tool_call_action_get_system_setting" translatable="false">Reading system setting</string>
+    <string name="tool_call_action_set_system_setting" translatable="false">Updating system setting</string>
+    <string name="tool_call_action_set_accessibility_enabled" translatable="false">Toggling Accessibility Service</string>
     <!-- Active tool banner: Taps a point or a screen element. A status that describes what the AI agent is doing now, never an instruction to the user. -->
     <string name="tool_call_action_tap">Tapping the screen</string>
     <!-- Active tool banner: Touches a point and holds it. -->

@@ -32,6 +32,7 @@ import com.danielealbano.androidremotecontrolmcp.mcp.oauth.installOAuthRoutes
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.LoggedToolRegistrar
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.McpToolUtils
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.ShellToolContext
+import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerAdminSettingsTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerAppManagementTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerCalendarTools
 import com.danielealbano.androidremotecontrolmcp.mcp.tools.registerCallTools
@@ -335,6 +336,7 @@ object McpIntegrationTestHelper {
             toolNamePrefix,
             perms,
         )
+        registerAdminSettingsTools(registrar, mockk(relaxed = true), toolNamePrefix, perms)
         registerTouchActionTools(registrar, deps.actionExecutor, toolNamePrefix, perms)
         registerGestureTools(registrar, deps.actionExecutor, toolNamePrefix, perms)
         registerInteractionToolBundle(registrar, deps, toolNamePrefix, perms)
